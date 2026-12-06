@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://c86w1biitsx2a"]
+
+[ext_resource type="Texture2D" uid="uid://ba63kng2vq5ja" path="res://textures/ui_elements.webp" id="1_chsa5"]
+
+[resource]
+atlas = ExtResource("1_chsa5")
+region = Rect2(397.17377, 405.90912, 175.20679, 168.59521)

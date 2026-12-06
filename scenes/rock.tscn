@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bm22ejcrdq85r"]
+
+[ext_resource type="Texture2D" uid="uid://b0cnvs657rjw1" path="res://textures/rock.webp" id="1_1di36"]
+[ext_resource type="Script" uid="uid://dpcy4u1e8yt8u" path="res://scripts/rock.gd" id="1_mek2u"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jpyye"]
+radius = 78.31347
+
+[node name="Rock" type="Area2D" unique_id=1626474597 groups=["rocks"]]
+script = ExtResource("1_mek2u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=848434229]
+position = Vector2(1, 11)
+shape = SubResource("CircleShape2D_jpyye")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2066888757]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_1di36")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

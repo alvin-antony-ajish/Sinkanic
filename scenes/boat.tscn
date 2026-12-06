@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://ik0fmax2owqc"]
+
+[ext_resource type="Texture2D" uid="uid://bo80qa77pfw6w" path="res://textures/boat.webp" id="1_0063d"]
+[ext_resource type="Script" uid="uid://b5pdmtoqycf0h" path="res://scripts/boat.gd" id="1_qyrje"]
+[ext_resource type="Shader" uid="uid://rq1ivg6i5i44" path="res://shaders/boat.gdshader" id="2_lw6pk"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jpyye"]
+radius = 41.0
+height = 152.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fiuhb"]
+shader = ExtResource("2_lw6pk")
+shader_parameter/bob_amount = 30.0
+shader_parameter/bob_speed = 5.0
+shader_parameter/tilt_amount = 0.025
+
+[node name="Boat" type="CharacterBody2D" unique_id=264693383]
+script = ExtResource("1_qyrje")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=519128549]
+position = Vector2(6, 26)
+shape = SubResource("CapsuleShape2D_jpyye")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1221020023]
+material = SubResource("ShaderMaterial_fiuhb")
+position = Vector2(5, 15)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_0063d")
