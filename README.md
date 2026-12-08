@@ -8,8 +8,9 @@
 
 ## 🎮 Play Now
 
-### [▶ Play Sinkanic](https://alvin-antony-ajish.github.io/Sinkanic/)
+### [▶ Play Sinkanic(GitHub Pages](https://alvin-antony-ajish.github.io/Sinkanic/)
 
+### [▶ Play Sinkanic(Itch.io](https://alvinmakesgames.itch.io/Sinkanic)
 ---
 
 ## 📖 About the Game
